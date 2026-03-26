@@ -1,0 +1,57 @@
+﻿@model IEnumerable<MVC_Project.Enrolment>
+
+@{
+    ViewBag.Title = "Index";
+}
+
+<h2>Index</h2>
+
+<p>
+    @Html.ActionLink("Create New", "Create")
+</p>
+<table class="table">
+    <tr>
+        <th>
+            @Html.DisplayNameFor(model => model.DateEnrolled)
+        </th>
+        <th>
+            @Html.DisplayNameFor(model => model.Grade)
+        </th>
+        <th>
+            @Html.DisplayNameFor(model => model.Semester)
+        </th>
+        <th>
+            @Html.DisplayNameFor(model => model.Student.Program)
+        </th>
+        <th>
+            @Html.DisplayNameFor(model => model.Subject.SubjectCode)
+        </th>
+        <th></th>
+    </tr>
+
+@foreach (var item in Model) {
+    <tr>
+        <td>
+            @Html.DisplayFor(modelItem => item.DateEnrolled)
+        </td>
+        <td>
+            @Html.DisplayFor(modelItem => item.Grade)
+        </td>
+        <td>
+            @Html.DisplayFor(modelItem => item.Semester)
+        </td>
+        <td>
+            @Html.DisplayFor(modelItem => item.Student.Program)
+        </td>
+        <td>
+            @Html.DisplayFor(modelItem => item.Subject.SubjectCode)
+        </td>
+        <td>
+            @Html.ActionLink("Edit", "Edit", new { id=item.EnrolmentID }) |
+            @Html.ActionLink("Details", "Details", new { id=item.EnrolmentID }) |
+            @Html.ActionLink("Delete", "Delete", new { id=item.EnrolmentID })
+        </td>
+    </tr>
+}
+
+</table>

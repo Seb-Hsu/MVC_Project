@@ -1,0 +1,42 @@
+﻿@model IEnumerable<MVC_Project.Student>
+@{
+    ViewBag.Title = "Index";
+}
+
+<h2>Student Utility</h2>
+
+<div style="margin-bottom:20px;">
+    @Html.ActionLink("Sort Ascending", "SortAscending", "Utility", null, new { @class = "btn btn-primary" })
+    @Html.ActionLink("Sort Descending", "SortDescending", "Utility", null, new { @class = "btn btn-primary" })
+</div>
+
+<div style="margin-bottom:20px;">
+    @using (Html.BeginForm("LinearSearch", "Utility", FormMethod.Get))
+            {
+                <input type="number" name="id" placeholder="Enter StudentID" required />
+                <input type="submit" value="Linear Search" class="btn btn-success" />
+            }
+
+    @using (Html.BeginForm("Binarysearch", "Utility", FormMethod.Get))
+            {
+                <input type="number" name="id" placeholder="Enter student ID" required />
+                <input type="submit" value="Binary Search" class="btn btn-success" />
+            }
+</div>
+
+<table class="table table-bordered">
+    <tr>
+        <th>StudentID</th>
+        <th>Name</th>
+        <th>Program</th>
+    </tr>
+
+    @foreach (var s in Model)
+            {
+                <tr>
+                    <td>@s.StudentID</td>
+                    <td>@s.Person.FirstName @s.Person.LastName</td>
+                    <td>@s.Program</td>
+                </tr>
+            }
+</table>

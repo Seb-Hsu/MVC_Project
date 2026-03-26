@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="f5eb067c32a34d599fd1b90936895b4e" Name="Diagram1">
+        <EntityTypeShape EntityType="TAFESAEnrolmentModel.Address" Width="1.5" PointX="4.375" PointY="1" IsExpanded="true" />
+        <EntityTypeShape EntityType="TAFESAEnrolmentModel.Enrolment" Width="1.5" PointX="7.75" PointY="4.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="TAFESAEnrolmentModel.Person" Width="1.5" PointX="0.75" PointY="3" IsExpanded="true" />
+        <EntityTypeShape EntityType="TAFESAEnrolmentModel.Student" Width="1.5" PointX="3" PointY="4.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="TAFESAEnrolmentModel.Subject" Width="1.5" PointX="3" PointY="7.75" IsExpanded="true" />
+        <AssociationConnector Association="TAFESAEnrolmentModel.FK__Address__PersonI__38996AB5" ManuallyRouted="false" />
+        <AssociationConnector Association="TAFESAEnrolmentModel.FK__Enrolment__Stude__403A8C7D" ManuallyRouted="false" />
+        <AssociationConnector Association="TAFESAEnrolmentModel.FK__Enrolment__Subje__412EB0B6" ManuallyRouted="false" />
+        <AssociationConnector Association="TAFESAEnrolmentModel.FK__Student__PersonI__3B75D760" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>
