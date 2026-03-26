@@ -1,0 +1,2 @@
+This project is a full-stack ASP.NET MVC web application developed as part of my Diploma of IT (Advanced Programming). It demonstrates practical skills in C#, MVC architecture, SQL database integration, form handling, validation, and CRUD operations.
+The system simulates a simple student enrolment workflow, allowing users to manage students, courses, and enrolments through a structured and user-friendly interface.
